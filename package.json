@@ -1,0 +1,36 @@
+{
+  "name": "quick-logtime",
+  "version": "1.0.0",
+  "description": "Tiny utility that adds automatic timestamps to console output.",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest",
+    "lint": "eslint . --ext .ts",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "console",
+    "timestamp",
+    "logging",
+    "node",
+    "deno",
+    "bun",
+    "browser"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "vitest": "^0.34.0",
+    "@types/node": "^20.0.0"
+  }
+}
