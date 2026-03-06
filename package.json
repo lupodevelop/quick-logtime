@@ -2,6 +2,15 @@
   "name": "quick-logtime",
   "version": "1.0.0",
   "description": "Tiny utility that adds automatic timestamps to console output.",
+  "author": "lupodevelop",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lupodevelop/quick-logtime.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lupodevelop/quick-logtime/issues"
+  },
+  "homepage": "https://github.com/lupodevelop/quick-logtime#readme",
   "main": "dist/index.js",
   "module": "dist/index.js",
   "types": "dist/index.d.ts",
